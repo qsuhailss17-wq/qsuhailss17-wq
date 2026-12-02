@@ -1,3 +1,5 @@
+AI Engineer specializing in AI-driven solutions, intelligent automation, and agent-based systems. Experienced in developing practical applications using Python, AI technologies, and automation frameworks. Passionate about building scalable solutions and continuously exploring emerging technologies.
+
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/quraishi-suhail-80ba39417/) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Quraishi Suhail) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:qsuhailss17@gmail.com) 
